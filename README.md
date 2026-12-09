@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Mahdis 👋
 
-<!--
-**mahdis-niroumand/mahdis-niroumand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+2nd-year **Computer Engineering** student at **Ankara Medipol University** (English program).
 
-Here are some ideas to get you started:
+### 📚 What I'm working on
+- Java & Object-Oriented Programming
+- Data Structures
+- Digital Logic Design
+- Discrete Mathematics & Linear Algebra
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎯 Currently
+- Building small projects to practice what I learn
+- Looking for a **software internship (staj)** in Ankara
+
+### 🌍 Languages
+English · Turkish · Persian
+
+### 📫 Contact
+mahdisniroumand@gmail.com
